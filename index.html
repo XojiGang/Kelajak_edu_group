@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kelajak o‘quv markazi | Til, IT va fan kurslari</title>
+  <meta name="description"
+    content="Kelajak o‘quv markazi: ingliz, koreys, xitoy, rus, turk, nemis tillari, Frontend, matematika, tarix, huquq. Kurslar 200 000 so‘mdan.">
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <a href="#top" class="brand"><img src="logo.png" alt="" width="54" height="42"><b>Kelajak</b></a>
+    <button id="menu" aria-expanded="false" aria-controls="nav">Menyu</button>
+    <nav id="nav">
+      <a href="#about">Biz haqimizda</a>
+      <a href="#narxlar">Kurs narxlari</a>
+      <a href="#contact">Bog‘lanish</a>
+      <a href="#yozilish" class="btn">Kursga yozilish</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div>
+        <h1>Biz bilan kelajakka birinchi qadamingizni qo‘ying</h1>
+        <p>Chet tillari, dasturlash va maktab fanlari bitta markazda. O‘zingizga mos kursni tanlang va bugun yoziling.
+        </p>
+        <div class="actions">
+          <a href="#yozilish" class="btn">Kursga yozilish</a>
+          <a href="#narxlar" class="btn line">Narxlarni ko‘rish</a>
+        </div>
+      </div>
+      <img src="logo.png" alt="Kelajak o‘quv markazi logotipi" width="277" height="216">
+    </section>
+
+    <section id="about">
+      <h2>Biz haqimizda</h2>
+      <p class="lead">Kelajak o‘quv markazi bilim olishni istaganlarga til, kasb va fanlarni o‘rgatadi.</p>
+      <ul class="stats">
+        <li><strong>2 yil</strong>tajriba</li>
+        <li><strong>100+</strong>o‘quvchi</li>
+        <li><strong>12+</strong>malakali o‘qituvchi</li>
+        <li><strong>11</strong>yo‘nalish</li>
+      </ul>
+    </section>
+
+    <section id="narxlar">
+      <h2>Kurs narxlari</h2>
+      <div class="filters" role="group" aria-label="Yo‘nalish bo‘yicha saralash">
+        <button data-f="all" aria-pressed="true">Barchasi</button>
+        <button data-f="til" aria-pressed="false">Tillar</button>
+        <button data-f="it" aria-pressed="false">IT</button>
+        <button data-f="fan" aria-pressed="false">Fanlar</button>
+      </div>
+      <ul id="courses"></ul>
+    </section>
+
+    <section id="yozilish">
+      <div>
+        <h2>Kursga yozilish</h2>
+        <p>Formani to‘ldiring va tugmani bosing. Arizangiz matni nusxalanadi va Telegram ochiladi. Matnni yozishmaga
+          qo‘yib yuboring.</p>
+      </div>
+      <form id="form">
+        <label>Ismingiz<input name="ism" required autocomplete="name"></label>
+        <label>Telefon raqamingiz<input name="tel" type="tel" required placeholder="+998 90 123 45 67"
+            autocomplete="tel"></label>
+        <label>Kurs<select name="kurs" id="select" required></select></label>
+        <button class="btn">Arizani nusxalab, Telegramni ochish</button>
+        <p id="status" role="status"></p>
+        <textarea id="out" readonly hidden rows="4" aria-label="Ariza matni"></textarea>
+      </form>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <img src="logo.png" alt="Kelajak o‘quv markazi" width="138" height="108">
+    <div>
+      <h2>Bog‘lanish</h2>
+      <p>Ish vaqti: Dushanba – Shanba, 8:00 – 17:00</p>
+      <p><a href="https://t.me/kelajak_oquvmarkazi" target="_blank" rel="noopener">Telegram: @kelajak_oquvmarkazi</a>
+      </p>
+      <p><a href="https://www.instagram.com/kelajak_education_" target="_blank" rel="noopener">Instagram:
+          @kelajak_education_</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
